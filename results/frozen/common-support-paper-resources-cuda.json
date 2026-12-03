@@ -1,0 +1,362 @@
+{
+  "device": "cuda",
+  "exclusive_to_this_experiment": true,
+  "command": "batch size 1, 4 warmups, 12 synchronized forwards, 16 samples",
+  "timing": {
+    "wiki": {
+      "dataset": "wiki",
+      "channels": 2000,
+      "horizon": 30,
+      "archive_count": 193,
+      "context_tensor_bytes": 23352544,
+      "data_tensor_bytes": 12192000,
+      "methods": {
+        "full": {
+          "median_ms": 16.046126,
+          "max_ms": 17.075938,
+          "parameters": 12664,
+          "checkpoint_bytes": 62841,
+          "peak_incremental_gpu_bytes": 638865920
+        },
+        "query_only": {
+          "median_ms": 16.887329,
+          "max_ms": 18.806661,
+          "parameters": 12664,
+          "checkpoint_bytes": 62943,
+          "peak_incremental_gpu_bytes": 637380096
+        },
+        "isotropic": {
+          "median_ms": 15.6418595,
+          "max_ms": 18.763504,
+          "parameters": 12664,
+          "checkpoint_bytes": 62926,
+          "peak_incremental_gpu_bytes": 637380096
+        },
+        "local_only": {
+          "median_ms": 11.794694,
+          "max_ms": 12.052314,
+          "parameters": 12664,
+          "checkpoint_bytes": 62943,
+          "peak_incremental_gpu_bytes": 637380096
+        }
+      }
+    },
+    "traffic": {
+      "dataset": "traffic",
+      "channels": 963,
+      "horizon": 24,
+      "archive_count": 3042,
+      "context_tensor_bytes": 54410588,
+      "data_tensor_bytes": 30823704,
+      "methods": {
+        "full": {
+          "median_ms": 9.8128675,
+          "max_ms": 11.811571,
+          "parameters": 8516,
+          "checkpoint_bytes": 44716,
+          "peak_incremental_gpu_bytes": 245436928
+        },
+        "query_only": {
+          "median_ms": 11.1148895,
+          "max_ms": 13.56866,
+          "parameters": 8516,
+          "checkpoint_bytes": 44882,
+          "peak_incremental_gpu_bytes": 245436928
+        },
+        "isotropic": {
+          "median_ms": 9.8473265,
+          "max_ms": 12.757494,
+          "parameters": 8516,
+          "checkpoint_bytes": 44865,
+          "peak_incremental_gpu_bytes": 245436928
+        },
+        "local_only": {
+          "median_ms": 6.0672429999999995,
+          "max_ms": 6.11635,
+          "parameters": 8516,
+          "checkpoint_bytes": 44882,
+          "peak_incremental_gpu_bytes": 245436928
+        }
+      }
+    },
+    "taxi": {
+      "dataset": "taxi",
+      "channels": 1214,
+      "horizon": 24,
+      "archive_count": 1033,
+      "context_tensor_bytes": 74620356,
+      "data_tensor_bytes": 14451456,
+      "methods": {
+        "full": {
+          "median_ms": 12.073679,
+          "max_ms": 14.641499,
+          "parameters": 9520,
+          "checkpoint_bytes": 48697,
+          "peak_incremental_gpu_bytes": 311108608
+        },
+        "query_only": {
+          "median_ms": 10.9954275,
+          "max_ms": 15.146395,
+          "parameters": 9520,
+          "checkpoint_bytes": 48799,
+          "peak_incremental_gpu_bytes": 311108608
+        },
+        "isotropic": {
+          "median_ms": 9.9601565,
+          "max_ms": 13.189068,
+          "parameters": 9520,
+          "checkpoint_bytes": 48782,
+          "peak_incremental_gpu_bytes": 311108608
+        },
+        "local_only": {
+          "median_ms": 6.647976,
+          "max_ms": 8.614969,
+          "parameters": 9520,
+          "checkpoint_bytes": 48799,
+          "peak_incremental_gpu_bytes": 311108608
+        }
+      }
+    },
+    "electricity": {
+      "dataset": "electricity",
+      "channels": 370,
+      "horizon": 24,
+      "archive_count": 4874,
+      "context_tensor_bytes": 31390032,
+      "data_tensor_bytes": 17265680,
+      "methods": {
+        "full": {
+          "median_ms": 7.2891785,
+          "max_ms": 11.612059,
+          "parameters": 6144,
+          "checkpoint_bytes": 35312,
+          "peak_incremental_gpu_bytes": 94300160
+        },
+        "query_only": {
+          "median_ms": 8.382935,
+          "max_ms": 11.665935,
+          "parameters": 6144,
+          "checkpoint_bytes": 35542,
+          "peak_incremental_gpu_bytes": 94300160
+        },
+        "isotropic": {
+          "median_ms": 7.3176939999999995,
+          "max_ms": 9.991196,
+          "parameters": 6144,
+          "checkpoint_bytes": 35461,
+          "peak_incremental_gpu_bytes": 94300160
+        },
+        "local_only": {
+          "median_ms": 3.7862585,
+          "max_ms": 7.215586,
+          "parameters": 6144,
+          "checkpoint_bytes": 35542,
+          "peak_incremental_gpu_bytes": 94300160
+        }
+      }
+    },
+    "solar": {
+      "dataset": "solar",
+      "channels": 137,
+      "horizon": 24,
+      "archive_count": 6050,
+      "context_tensor_bytes": 18710596,
+      "data_tensor_bytes": 7681864,
+      "methods": {
+        "full": {
+          "median_ms": 7.2672620000000006,
+          "max_ms": 7.307738,
+          "parameters": 5212,
+          "checkpoint_bytes": 31498,
+          "peak_incremental_gpu_bytes": 37637632
+        },
+        "query_only": {
+          "median_ms": 8.378425499999999,
+          "max_ms": 8.388651,
+          "parameters": 5212,
+          "checkpoint_bytes": 31600,
+          "peak_incremental_gpu_bytes": 37637632
+        },
+        "isotropic": {
+          "median_ms": 7.3000385,
+          "max_ms": 7.369109,
+          "parameters": 5212,
+          "checkpoint_bytes": 31583,
+          "peak_incremental_gpu_bytes": 37637632
+        },
+        "local_only": {
+          "median_ms": 3.6382700000000003,
+          "max_ms": 3.655129,
+          "parameters": 5212,
+          "checkpoint_bytes": 31600,
+          "peak_incremental_gpu_bytes": 37637632
+        }
+      }
+    },
+    "exchange": {
+      "dataset": "exchange",
+      "channels": 8,
+      "horizon": 30,
+      "archive_count": 5352,
+      "context_tensor_bytes": 9563034,
+      "data_tensor_bytes": 388544,
+      "methods": {
+        "full": {
+          "median_ms": 7.156817,
+          "max_ms": 7.204411,
+          "parameters": 4696,
+          "checkpoint_bytes": 31037,
+          "peak_incremental_gpu_bytes": 5033984
+        },
+        "query_only": {
+          "median_ms": 8.274281,
+          "max_ms": 8.300667,
+          "parameters": 4696,
+          "checkpoint_bytes": 31203,
+          "peak_incremental_gpu_bytes": 5033984
+        },
+        "isotropic": {
+          "median_ms": 7.22035,
+          "max_ms": 7.267666,
+          "parameters": 4696,
+          "checkpoint_bytes": 31186,
+          "peak_incremental_gpu_bytes": 5033984
+        },
+        "local_only": {
+          "median_ms": 3.5666305,
+          "max_ms": 6.519414,
+          "parameters": 4696,
+          "checkpoint_bytes": 31203,
+          "peak_incremental_gpu_bytes": 3258880
+        }
+      }
+    }
+  },
+  "training": {
+    "sample_interval_seconds": 10,
+    "peak_sampled_gpu_mib": {
+      "wiki-isotropic-8012-0": 3232,
+      "wiki-query_only-8012-0": 3232,
+      "wiki-local_only-8012-0": 3228,
+      "wiki-query_only-8013-0": 3232,
+      "wiki-isotropic-8013-0": 3232,
+      "wiki-local_only-8013-0": 3228,
+      "traffic-query_only-8012-0": 1444,
+      "traffic-isotropic-8012-0": 1444,
+      "traffic-local_only-8012-0": 1442,
+      "traffic-query_only-8013-0": 1444,
+      "traffic-isotropic-8013-0": 1444,
+      "traffic-local_only-8013-0": 1444,
+      "taxi-query_only-8012-0": 1798,
+      "taxi-isotropic-8012-0": 1798,
+      "taxi-local_only-8012-0": 1796,
+      "taxi-query_only-8013-0": 1798,
+      "taxi-isotropic-8013-0": 1798,
+      "taxi-local_only-8013-0": 1796,
+      "electricity-query_only-8012-0": 778,
+      "electricity-isotropic-8012-0": 778,
+      "electricity-local_only-8012-0": 738,
+      "electricity-query_only-8013-0": 778,
+      "electricity-isotropic-8013-0": 778,
+      "electricity-local_only-8013-0": 738,
+      "solar-query_only-8012-0": 484,
+      "solar-isotropic-8012-0": 484,
+      "solar-local_only-8012-0": 460,
+      "solar-query_only-8013-0": 484,
+      "solar-isotropic-8013-0": 484,
+      "exchange-query_only-8012-0": 288,
+      "solar-local_only-8013-0": 460,
+      "exchange-isotropic-8012-0": 288,
+      "exchange-local_only-8012-0": 288,
+      "exchange-query_only-8013-0": 288,
+      "exchange-isotropic-8013-0": 288,
+      "exchange-local_only-8013-0": 288,
+      "wiki-full-8012-1": 3230,
+      "wiki-query_only-8012-1": 3230,
+      "wiki-full-8013-1": 3230,
+      "wiki-query_only-8013-1": 3230,
+      "traffic-full-8012-1": 1484,
+      "traffic-query_only-8012-1": 1484,
+      "traffic-full-8013-1": 1484,
+      "traffic-query_only-8013-1": 1484,
+      "taxi-full-8012-1": 1730,
+      "taxi-query_only-8012-1": 1730,
+      "taxi-full-8013-1": 1730,
+      "taxi-query_only-8013-1": 1730,
+      "electricity-full-8012-1": 758,
+      "electricity-query_only-8012-1": 758,
+      "electricity-full-8013-1": 758,
+      "electricity-query_only-8013-1": 758,
+      "solar-full-8012-1": 484,
+      "solar-query_only-8012-1": 484,
+      "solar-full-8013-1": 484,
+      "solar-query_only-8013-1": 484,
+      "exchange-full-8012-1": 288,
+      "exchange-query_only-8012-1": 288,
+      "exchange-full-8013-1": 288,
+      "exchange-query_only-8013-1": 288
+    },
+    "walltime_seconds": {
+      "0-electricity-isotropic-8012": 84.67958450317383,
+      "0-electricity-isotropic-8013": 87.87722563743591,
+      "0-electricity-local_only-8012": 59.091853618621826,
+      "0-electricity-local_only-8013": 58.1338324546814,
+      "0-electricity-query_only-8012": 87.87893843650818,
+      "0-electricity-query_only-8013": 86.53292679786682,
+      "0-exchange-isotropic-8012": 33.536935567855835,
+      "0-exchange-isotropic-8013": 37.55769324302673,
+      "0-exchange-local_only-8012": 22.86111068725586,
+      "0-exchange-local_only-8013": 36.9062705039978,
+      "0-exchange-query_only-8012": 57.420748233795166,
+      "0-exchange-query_only-8013": 47.725680351257324,
+      "0-solar-isotropic-8012": 56.39071726799011,
+      "0-solar-isotropic-8013": 48.23147225379944,
+      "0-solar-local_only-8012": 25.890632390975952,
+      "0-solar-local_only-8013": 36.740413188934326,
+      "0-solar-query_only-8012": 63.65822696685791,
+      "0-solar-query_only-8013": 55.475491523742676,
+      "0-taxi-isotropic-8012": 204.0522644519806,
+      "0-taxi-isotropic-8013": 198.51757264137268,
+      "0-taxi-local_only-8012": 167.73850059509277,
+      "0-taxi-local_only-8013": 154.04626083374023,
+      "0-taxi-query_only-8012": 209.98789262771606,
+      "0-taxi-query_only-8013": 231.99986457824707,
+      "0-traffic-isotropic-8012": 159.9242720603943,
+      "0-traffic-isotropic-8013": 168.62064123153687,
+      "0-traffic-local_only-8012": 129.49402737617493,
+      "0-traffic-local_only-8013": 135.96911025047302,
+      "0-traffic-query_only-8012": 166.26401472091675,
+      "0-traffic-query_only-8013": 175.5630021095276,
+      "0-wiki-isotropic-8012": 368.646404504776,
+      "0-wiki-isotropic-8013": 378.537437915802,
+      "0-wiki-local_only-8012": 334.4875795841217,
+      "0-wiki-local_only-8013": 337.70979595184326,
+      "0-wiki-query_only-8012": 377.9585485458374,
+      "0-wiki-query_only-8013": 388.3125660419464,
+      "1-electricity-full-8012": 102.74350333213806,
+      "1-electricity-full-8013": 76.18913292884827,
+      "1-electricity-query_only-8012": 90.19290137290955,
+      "1-electricity-query_only-8013": 78.93413376808167,
+      "1-exchange-full-8012": 51.53976583480835,
+      "1-exchange-full-8013": 50.87255930900574,
+      "1-exchange-query_only-8012": 55.340628147125244,
+      "1-exchange-query_only-8013": 47.37330889701843,
+      "1-solar-full-8012": 58.14204406738281,
+      "1-solar-full-8013": 52.44696068763733,
+      "1-solar-query_only-8012": 54.93090629577637,
+      "1-solar-query_only-8013": 54.63176727294922,
+      "1-taxi-full-8012": 182.6150348186493,
+      "1-taxi-full-8013": 185.94191455841064,
+      "1-taxi-query_only-8012": 216.4413504600525,
+      "1-taxi-query_only-8013": 166.9919400215149,
+      "1-traffic-full-8012": 160.33382201194763,
+      "1-traffic-full-8013": 153.83220982551575,
+      "1-traffic-query_only-8012": 174.02327013015747,
+      "1-traffic-query_only-8013": 175.80600237846375,
+      "1-wiki-full-8012": 340.40696120262146,
+      "1-wiki-full-8013": 282.6353385448456,
+      "1-wiki-query_only-8012": 374.1000690460205,
+      "1-wiki-query_only-8013": 290.4325716495514
+    }
+  }
+}

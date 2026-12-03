@@ -1,0 +1,154 @@
+{
+  "wiki": {
+    "0": [
+      {
+        "origin": 762,
+        "signal_alignment": 0.00307827559299767,
+        "transfer_energy": 0.0012320546666160226,
+        "point_mean_squared_improvement": 0.00492449663579464,
+        "exact_crps_gain": 0.017229613242076988
+      },
+      {
+        "origin": 792,
+        "signal_alignment": -0.001030921470373869,
+        "transfer_energy": 0.0010561220115050673,
+        "point_mean_squared_improvement": -0.003117965068668127,
+        "exact_crps_gain": -0.011082443146243591
+      },
+      {
+        "origin": 822,
+        "signal_alignment": 0.0007836227887310088,
+        "transfer_energy": 0.0005291941342875361,
+        "point_mean_squared_improvement": 0.0010380514431744814,
+        "exact_crps_gain": 0.00746648345154147
+      },
+      {
+        "origin": 852,
+        "signal_alignment": 0.0010067527182400227,
+        "transfer_energy": 0.0005465067806653678,
+        "point_mean_squared_improvement": 0.0014669985976070166,
+        "exact_crps_gain": 0.006913646041316564
+      },
+      {
+        "origin": 882,
+        "signal_alignment": 0.0002470598847139627,
+        "transfer_energy": 0.0008285625372081995,
+        "point_mean_squared_improvement": -0.00033444276778027415,
+        "exact_crps_gain": 0.0020689816397651203
+      }
+    ],
+    "1": [
+      {
+        "origin": 582,
+        "signal_alignment": 0.0025658283848315477,
+        "transfer_energy": 0.005620084702968597,
+        "point_mean_squared_improvement": -0.0004884279333055019,
+        "exact_crps_gain": 0.007438267320696364
+      },
+      {
+        "origin": 612,
+        "signal_alignment": 0.0021273442544043064,
+        "transfer_energy": 0.003441848326474428,
+        "point_mean_squared_improvement": 0.0008128401823341846,
+        "exact_crps_gain": 0.0006055896047479428
+      },
+      {
+        "origin": 642,
+        "signal_alignment": 0.0015579808969050646,
+        "transfer_energy": 0.0007807169458828866,
+        "point_mean_squared_improvement": 0.0023352447897195816,
+        "exact_crps_gain": 0.010232034045834094
+      },
+      {
+        "origin": 672,
+        "signal_alignment": 0.004848393611609936,
+        "transfer_energy": 0.0011246363865211606,
+        "point_mean_squared_improvement": 0.008572150953114033,
+        "exact_crps_gain": 0.02552058958525627
+      },
+      {
+        "origin": 702,
+        "signal_alignment": 0.00025988795096054673,
+        "transfer_energy": 0.0031911907717585564,
+        "point_mean_squared_improvement": -0.0026714149862527847,
+        "exact_crps_gain": -0.011735581787220395
+      }
+    ]
+  },
+  "exchange": {
+    "0": [
+      {
+        "origin": 6071,
+        "signal_alignment": -1.2361633707769215e-06,
+        "transfer_energy": 7.624701652275689e-07,
+        "point_mean_squared_improvement": -3.234796849937993e-06,
+        "exact_crps_gain": -0.0003032260626305112
+      },
+      {
+        "origin": 6101,
+        "signal_alignment": 2.992731606354937e-05,
+        "transfer_energy": 8.44612077344209e-06,
+        "point_mean_squared_improvement": 5.140851135365665e-05,
+        "exact_crps_gain": 0.0017560886589480002
+      },
+      {
+        "origin": 6131,
+        "signal_alignment": 2.162852524634218e-06,
+        "transfer_energy": 9.290908565162681e-06,
+        "point_mean_squared_improvement": -4.965203515894245e-06,
+        "exact_crps_gain": -5.632135726281462e-05
+      },
+      {
+        "origin": 6161,
+        "signal_alignment": 4.289653224986978e-05,
+        "transfer_energy": 1.4088035641179886e-05,
+        "point_mean_squared_improvement": 7.170502794906497e-05,
+        "exact_crps_gain": 0.0022152423202795824
+      },
+      {
+        "origin": 6191,
+        "signal_alignment": 7.480269914594828e-07,
+        "transfer_energy": 1.5867589127083193e-06,
+        "point_mean_squared_improvement": -9.070492978935363e-08,
+        "exact_crps_gain": -0.0005698409513175753
+      }
+    ],
+    "1": [
+      {
+        "origin": 5891,
+        "signal_alignment": 1.0570764970907476e-05,
+        "transfer_energy": 1.1356798495398834e-05,
+        "point_mean_squared_improvement": 9.784731446416117e-06,
+        "exact_crps_gain": -0.00016697110604016636
+      },
+      {
+        "origin": 5921,
+        "signal_alignment": -4.4946659727429505e-06,
+        "transfer_energy": 8.016857577786141e-07,
+        "point_mean_squared_improvement": -9.791017873794772e-06,
+        "exact_crps_gain": -0.0005544837990717841
+      },
+      {
+        "origin": 5951,
+        "signal_alignment": -8.267637167591602e-05,
+        "transfer_energy": 7.879280747147277e-05,
+        "point_mean_squared_improvement": -0.0002441455435473472,
+        "exact_crps_gain": -0.003396858242916804
+      },
+      {
+        "origin": 5981,
+        "signal_alignment": -7.814395758032333e-06,
+        "transfer_energy": 2.3445002170774387e-06,
+        "point_mean_squared_improvement": -1.797329241526313e-05,
+        "exact_crps_gain": -0.0004321614429365194
+      },
+      {
+        "origin": 6011,
+        "signal_alignment": -5.6829521781764925e-05,
+        "transfer_energy": 3.534776624292135e-05,
+        "point_mean_squared_improvement": -0.0001490068098064512,
+        "exact_crps_gain": -0.0038188025660407104
+      }
+    ]
+  }
+}

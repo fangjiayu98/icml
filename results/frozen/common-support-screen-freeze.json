@@ -1,0 +1,150 @@
+{
+  "model": "CommonSupportLaw",
+  "forecast_paths": 16,
+  "epochs": 24,
+  "selection": "chronological validation",
+  "seed": 8011,
+  "observation": "last H, fixed official query origin",
+  "sources": {
+    "common_support_law.py": "0aacd086cdd30935799b9aec13075813d1445ad7082906e94808bafd6ee30494",
+    "identifiable_innovation_law.py": "38376886e73b99d9fd5115ffc286862b4e1d9ef638921527f5161b5e3ed4a583",
+    "fragment_innovation_law.py": "9f6f39f93b8ca86f9f1b1d07ba4defce17f0295f0ea72f72dbcde8b05a7ea492",
+    "replay_posterior_law.py": "dac132d5ee89ed093a2f91cece320fb749a398a220a3f74f1161b66842ca2685",
+    "replay_transition_law.py": "67b69479d3f37e7d192906b41653822fd653ab0d9dadf6747e967e400178bb6c",
+    "boundary_path_law.py": "72e6f60f30c5d1b473a81a2df11afd585ee98023b3f32081262c3304e017ce00",
+    "quotient_lifting_law.py": "6601d729dc644a580b7a4147420d557404491b16634dfeb07e026d1f7e40f895",
+    "independent_innovation_law.py": "aaa3d4eefdf93d443cea1447305efe7eced986e51955e0a3d31410deabdbdca5",
+    "train_independent_lifting.py": "6a02663cee27ffa27c5d0b9bd7ba885399053362d189f0a0160e1f7d2a307a31"
+  },
+  "pilot": {
+    "wiki": {
+      "official": 0.055321516429548655,
+      "cutoff": 0.0614,
+      "selected_epoch": 21,
+      "origins": [
+        762,
+        792,
+        822,
+        852,
+        882
+      ]
+    },
+    "taxi": {
+      "official": 0.15331982791270002,
+      "cutoff": 0.1688,
+      "selected_epoch": 13,
+      "origins": [
+        17645,
+        17669,
+        17693,
+        17717,
+        17741,
+        17765,
+        17789,
+        17813,
+        17837,
+        17861,
+        17885,
+        17909,
+        17933,
+        17957,
+        17981,
+        18005,
+        18029,
+        18053,
+        18077,
+        18101,
+        18125,
+        18149,
+        18173,
+        18197,
+        18221,
+        18245,
+        18269,
+        18293,
+        18317,
+        18341,
+        18365,
+        18389,
+        18413,
+        18437,
+        18461,
+        18485,
+        18509,
+        18533,
+        18557,
+        18581,
+        18605,
+        18629,
+        18653,
+        18677,
+        18701,
+        18725,
+        18749,
+        18773,
+        18797,
+        18821,
+        18845,
+        18869,
+        18893,
+        18917,
+        18941,
+        18965
+      ]
+    },
+    "traffic": {
+      "official": 0.0544707716864348,
+      "cutoff": 0.0589,
+      "selected_epoch": 24,
+      "origins": [
+        4001,
+        4025,
+        4049,
+        4073,
+        4097,
+        4121,
+        4145
+      ]
+    },
+    "electricity": {
+      "official": 0.023667008679050285,
+      "cutoff": 0.0315,
+      "selected_epoch": 24,
+      "origins": [
+        5833,
+        5857,
+        5881,
+        5905,
+        5929,
+        5953,
+        5977
+      ]
+    },
+    "solar": {
+      "official": 0.316048050811785,
+      "cutoff": 0.373,
+      "selected_epoch": 17,
+      "origins": [
+        7009,
+        7033,
+        7057,
+        7081,
+        7105,
+        7129,
+        7153
+      ]
+    },
+    "exchange": {
+      "official": 0.004620495293033635,
+      "cutoff": 0.0072,
+      "selected_epoch": 15,
+      "origins": [
+        6071,
+        6101,
+        6131,
+        6161,
+        6191
+      ]
+    }
+  }
+}
