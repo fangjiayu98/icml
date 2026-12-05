@@ -98,7 +98,7 @@ class ArchivePhaseBalancedLaw(nn.Module):
         if self.mode == "global":
             global_logit = (logits*duration[None,:,None]).sum(1)
             return paths, (prior.clamp_min(1.e-15).log()+global_logit).masked_fill(prior==0,-torch.inf).softmax(-1)
-        if (self.mode == "phase-shifted") != getattr(self,"audit_shift",False):
+        if (self.mode == "phase-shifted") != getattr(self, "phase_shift_enabled", False):
             logits = logits.roll(2,1)
         weights = balance(logits,prior,duration)
         if self.mode == "unbalanced":

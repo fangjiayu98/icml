@@ -1,17 +1,15 @@
 import argparse
 import json
-import sys
 from pathlib import Path
 from unittest.mock import patch
 
 import numpy as np
 import torch
 
-sys.path.insert(0, "/root/autodl-tmp/rank-consensus-audit-v1")
 from wiki_loader import streamed
 from decompose import metric
 
-from audit_balanced_phase_oracle import CHART, ROOT, create_history
+from balanced_phase_oracle import CHART, ROOT, create_history
 from conditional_rank_feedback import rank_key
 from evaluate_official_distribution_chart import backbone_for
 from fixed_path_budget import transport_budget

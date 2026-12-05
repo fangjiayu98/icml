@@ -1,9 +1,9 @@
 """A differentiable proper-score projector for a shared finite trajectory law."""
 import torch
 
-from audit_crps_budget_projector import projection
-from audit_crps_mean_orthogonal_law import continuous_atoms, exact_mean_atoms
-from audit_observed_innovation_transfer import rectify
+from crps_budget_projector import projection
+from crps_mean_orthogonal_law import continuous_atoms, exact_mean_atoms
+from observed_innovation_transfer import rectify
 from fixed_path_budget import transport_budget
 from dual_quantile_projection import mean_constrained_knots
 from train_distribution_chart import extract_forecast

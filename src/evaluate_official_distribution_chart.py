@@ -6,8 +6,8 @@ import numpy as np
 import torch
 from torch import nn
 
-from audit_balanced_phase_oracle import CHART, ROOT, SPLITS, create_history, create_model
-from audit_validation_shift_gain import validation_context
+from balanced_phase_oracle import CHART, ROOT, SPLITS, create_history, create_model
+from validation_shift_gain import validation_context
 from train_distribution_chart import ChartForecaster, basis_name, evaluation, pack, summarize
 from transition_transport import evaluate
 

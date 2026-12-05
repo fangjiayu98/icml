@@ -4,9 +4,9 @@ import json
 
 import torch
 
-from audit_balanced_evidence_law import statistic
-from audit_balanced_phase_oracle import CHART, ROOT, SPLITS, create_history, create_model, load_pair
-from audit_observed_innovation_transfer import moments
+from balanced_evidence_law import statistic
+from balanced_phase_oracle import CHART, ROOT, SPLITS, create_history, create_model, load_pair
+from observed_innovation_transfer import moments
 from fixed_path_budget import transport_budget
 from stratified_transport import weighted_crps
 from train_distribution_chart import ChartForecaster, extract_forecast

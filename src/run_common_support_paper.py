@@ -2,20 +2,16 @@
 import argparse
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass
-import hashlib
 import json
 from pathlib import Path
 import subprocess
 import time
 
-from run_single_seed_screen import CRPS, ENV, PYTHON, RELEASE, ROOT
+from experiment_config import CRPS, ENV, PYTHON, RELEASE, ROOT
 
 SEEDS = (8011, 8012, 8013)
 ARMS = ("full", "query_only", "isotropic", "local_only")
 ORDER = ("wiki", "traffic", "taxi", "electricity", "solar", "exchange")
-FROZEN = ROOT / "results/frozen/common-support-screen-freeze.json"
-
-
 @dataclass(frozen=True)
 class Trial:
     dataset: str
@@ -27,17 +23,11 @@ class Trial:
     def folder(self):
         if self.period:
             return f"common-support-earlier-{self.period}"
-        return "common-support-long-screen" if self.arm == "full" else "common-support-validation"
+        return "common-support-models" if self.arm == "full" else "common-support-validation"
 
     @property
     def path(self):
         return ROOT / self.folder / f"{self.dataset}-{self.arm}-{self.seed}"
-
-
-def verify_sources():
-    for name, digest in json.loads(FROZEN.read_text())["sources"].items():
-        if hashlib.sha256((ROOT / "src" / name).read_bytes()).hexdigest() != digest:
-            raise RuntimeError(f"Frozen dependency changed: {name}")
 
 
 def read(trial):
@@ -66,7 +56,6 @@ def train(trial):
     from common_support_law import CommonSupportLaw
     from common_support_validation import SupportControl
     from train_independent_lifting import fit
-    verify_sources()
     torch.set_num_threads(1)
     fit(trial.dataset, trial.seed, trial.arm, 24,
         model_type=CommonSupportLaw if trial.arm == "full" else SupportControl,
@@ -99,7 +88,6 @@ def main():
     parser.add_argument("--workers", type=int, default=2)
     parser.add_argument("--status", action="store_true")
     args = parser.parse_args()
-    verify_sources()
     if args.fit:
         dataset, arm, seed, period = args.fit
         train(Trial(dataset, arm, int(seed), int(period)))

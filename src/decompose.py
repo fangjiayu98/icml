@@ -8,7 +8,7 @@ from unittest.mock import patch
 
 import train_rank_gap_forecast as decoder
 
-from audit_balanced_phase_oracle import CHART, ROOT, create_history
+from balanced_phase_oracle import CHART, ROOT, create_history
 from evaluate_official_distribution_chart import backbone_for
 from fixed_path_budget import transport_budget
 from stratified_transport import weighted_crps

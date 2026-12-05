@@ -6,9 +6,9 @@ import numpy as np
 import torch
 from scipy.optimize import linprog
 
-from audit_archive_entropic_copula import balance, covariance, group_pair
-from audit_balanced_phase_oracle import CHART, ROOT, SPLITS, create_history, create_model, load_pair
-from audit_validation_shift_gain import validation_context
+from archive_entropic_copula import balance, covariance, group_pair
+from balanced_phase_oracle import CHART, ROOT, SPLITS, create_history, create_model, load_pair
+from validation_shift_gain import validation_context
 from stratified_transport import weighted_crps
 
 

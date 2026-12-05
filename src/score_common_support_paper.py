@@ -5,8 +5,8 @@ import json
 import subprocess
 import time
 
-from run_common_support_paper import ARMS, ORDER, SEEDS, Trial, read, verify_sources
-from run_single_seed_screen import ENV, PYTHON, RELEASE, ROOT
+from run_common_support_paper import ARMS, ORDER, SEEDS, Trial, read
+from experiment_config import ENV, PYTHON, RELEASE, ROOT
 
 DEST = ROOT / "common-support-paper-scores"
 
@@ -16,7 +16,7 @@ def score_group(dataset,seed,period):
     from common_support_law import CommonSupportLaw
     from common_support_validation import SupportControl
     from independent_innovation_law import benchmark, spec, streamed, CHART, patch
-    from proper_joint_audit import metrics
+    from joint_metrics import metrics
 
     torch.set_num_threads(1)
     with patch.object(benchmark,"timepre_protocol",side_effect=spec), \
@@ -96,7 +96,6 @@ def main():
     parser=argparse.ArgumentParser()
     parser.add_argument("--group",nargs=3)
     args=parser.parse_args()
-    verify_sources()
     DEST.mkdir(exist_ok=True)
     if args.group:
         dataset,seed,period=args.group

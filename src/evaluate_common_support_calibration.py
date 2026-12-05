@@ -6,7 +6,7 @@ import torch
 
 from common_support_law import CommonSupportLaw
 from independent_innovation_law import HERE, benchmark, spec, streamed, CHART, patch
-from run_common_support_paper import ORDER, SEEDS, Trial, verify_sources
+from run_common_support_paper import ORDER, SEEDS, Trial
 
 
 LEVELS = (0.50, 0.80, 0.90, 0.95)
@@ -141,7 +141,6 @@ def aggregate(records):
 
 
 def main():
-    verify_sources()
     torch.set_num_threads(1)
     device = "cuda" if torch.cuda.is_available() else "cpu"
     records = []

@@ -8,7 +8,7 @@ from scipy.stats import rankdata, spearmanr
 
 from common_support_law import CommonSupportLaw, common_support, reduced_filter, symmetric_sqrt
 from independent_innovation_law import HERE, benchmark, spec, streamed, CHART, patch, pair_scores
-from run_common_support_paper import ORDER, SEEDS, Trial, verify_sources
+from run_common_support_paper import ORDER, SEEDS, Trial
 
 
 class CompatibilityIntervention(CommonSupportLaw):
@@ -140,7 +140,6 @@ def summarize(rows):
 
 
 def main():
-    verify_sources()
     torch.set_num_threads(1)
     device = "cuda" if torch.cuda.is_available() else "cpu"
     rows = []

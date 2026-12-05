@@ -8,7 +8,7 @@ import numpy as np
 import torch
 from scipy.optimize import OptimizeWarning, linprog
 
-from audit_archive_law_gap import CHART, ROOT, SPLITS, create_model, load_pair
+from archive_context import CHART, ROOT, SPLITS, create_model, load_pair
 from innovation_transport import create_history
 
 WIDE = dict(traffic=48,electricity=48,solar=56,exchange=48)

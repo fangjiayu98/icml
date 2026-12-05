@@ -4,9 +4,9 @@ import json
 
 import torch
 
-from audit_balanced_phase_oracle import CHART, ROOT, SPLITS, create_history, create_model, load_pair
-from audit_cross_section_moment_projection import case
-from audit_validation_shift_gain import validation_context
+from balanced_phase_oracle import CHART, ROOT, SPLITS, create_history, create_model, load_pair
+from cross_section_moment_projection import case
+from validation_shift_gain import validation_context
 from stratified_transport import weighted_crps
 
 PERCENTILES=(.025,.075,.15,.25,.40,.50,.60,.75,.85,.925,.975)

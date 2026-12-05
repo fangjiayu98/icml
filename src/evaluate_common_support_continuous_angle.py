@@ -6,7 +6,7 @@ from types import SimpleNamespace
 import torch
 
 from common_support_law import CommonSupportLaw
-from common_support_reviewer_controls import ReviewerControlLaw
+from common_support_matched_controls import MatchedControlLaw
 from common_support_validation import SupportControl
 from independent_innovation_law import HERE
 
@@ -58,9 +58,9 @@ def evaluate():
         models = {
             "full": CommonSupportLaw(1, horizon, None, "full"),
             "receiver": SupportControl(1, horizon, None, "query_only"),
-            "energy_i": ReviewerControlLaw(1, horizon, None, "energy_isotropic"),
-            "rotated": ReviewerControlLaw(1, horizon, None, "spectrum_rotated"),
-            "direct_b": ReviewerControlLaw(1, horizon, None, "square_overlap"),
+            "energy_i": MatchedControlLaw(1, horizon, None, "energy_isotropic"),
+            "rotated": MatchedControlLaw(1, horizon, None, "spectrum_rotated"),
+            "direct_b": MatchedControlLaw(1, horizon, None, "square_overlap"),
             "local": SupportControl(1, horizon, None, "local_only"),
         }
         for noise in (0.05, 0.10, 0.20):

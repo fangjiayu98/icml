@@ -4,9 +4,9 @@ This repository contains the implementation, trained checkpoints, and experiment
 
 ## Included artifacts
 
-- `common-support-long-screen/`: CommonSupport checkpoints for six datasets and three seeds.
+- `common-support-models/`: CommonSupport checkpoints for six datasets and three seeds.
 - `common-support-validation/`: receiver-only, isotropic, and local-only control checkpoints.
-- `common-support-reviewer-controls/`: matched control checkpoints used in the experiments.
+- `common-support-matched-controls/`: matched control checkpoints used in the experiments.
 - `results/frozen/`: experiment summaries reported in the paper.
 - `common-support-paper-scores/`: per-origin evaluation scores.
 - `src/`: model, evaluation, calibration, and plotting code.

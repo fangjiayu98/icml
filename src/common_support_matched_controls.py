@@ -10,7 +10,7 @@ from common_support_law import (
 from fragment_innovation_law import uniform_assignment
 
 
-class ReviewerControlLaw(CommonSupportLaw):
+class MatchedControlLaw(CommonSupportLaw):
     """Controls that match transport energy or preserve operator spectrum."""
 
     def __init__(self, channels, horizon, chart, arm):

@@ -6,9 +6,9 @@ import numpy as np
 import torch
 from torch import nn
 
-from audit_balanced_phase_oracle import CHART, ROOT, SPLITS, WIDE, create_history, load_pair
-from audit_observed_innovation_transfer import rectify
-from audit_validation_shift_gain import validation_context
+from balanced_phase_oracle import CHART, ROOT, SPLITS, WIDE, create_history, load_pair
+from observed_innovation_transfer import rectify
+from validation_shift_gain import validation_context
 from conditional_rank_feedback import archive_recency, locally_observed_rank_direction, predict_rank_feedback, rank_key
 from dual_quantile_projection import mean_constrained_knots
 from evaluate_official_distribution_chart import backbone_for
